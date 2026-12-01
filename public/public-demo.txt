@@ -1,0 +1,5 @@
+Project: AWS S3 Backup and Sync Utility
+
+This is a public demonstration file.
+
+It verifies that Amazon S3 allows public read access only to objects inside the public/ folder.

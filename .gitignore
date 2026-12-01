@@ -1,0 +1,9 @@
+@'
+.venv/
+__pycache__/
+*.pyc
+.env
+.aws/
+downloads/*
+!downloads/.gitkeep
+'@ | Set-Content .gitignore

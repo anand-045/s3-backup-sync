@@ -1,0 +1,11 @@
+Project: Automated Cloud Storage Backup and Sync Utility
+
+This is a sample file used to demonstrate automated file backup using Python, Boto3, and Amazon S3.
+
+It demonstrates:
+- Uploading local files to Amazon S3.
+- Synchronizing new and modified files.
+- Skipping unchanged files.
+- Adding custom metadata and object tags.
+
+Backup Type: Private
